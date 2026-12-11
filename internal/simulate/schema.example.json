@@ -1,0 +1,13 @@
+{
+  "database": "sandbox",
+  "tables": [
+    {
+      "schema": "public",
+      "name": "example",
+      "columns": [
+        {"name": "id", "type": "int64", "primaryKey": true},
+        {"name": "value", "type": "string"}
+      ]
+    }
+  ]
+}
