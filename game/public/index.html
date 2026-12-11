@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Match room</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">Match room</p>
+        <h1>Harbor vs Quay</h1>
+      </div>
+      <p id="status" class="status">Prematch</p>
+    </header>
+    <main>
+      <section class="scoreboard" aria-labelledby="score-label">
+        <h2 id="score-label">Score</h2>
+        <div class="score">
+          <div>
+            <p class="team" id="home-name">Harbor</p>
+            <p class="score-num" id="home-score">0</p>
+          </div>
+          <p class="minute" id="minute">0'</p>
+          <div>
+            <p class="team" id="away-name">Quay</p>
+            <p class="score-num" id="away-score">0</p>
+          </div>
+        </div>
+        <ul id="goal-list" class="goals"></ul>
+        <p id="last-event" class="event">Waiting for the first committed change.</p>
+      </section>
+      <section aria-labelledby="users-label">
+        <h2 id="users-label">Seats</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Pick</th>
+              <th>Stake</th>
+            </tr>
+          </thead>
+          <tbody id="users"></tbody>
+        </table>
+      </section>
+      <section aria-labelledby="board-label">
+        <h2 id="board-label">Leaderboard</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>Pick</th>
+              <th>Profit</th>
+            </tr>
+          </thead>
+          <tbody id="board"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

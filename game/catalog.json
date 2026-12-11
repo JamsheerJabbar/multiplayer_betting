@@ -1,0 +1,42 @@
+{
+  "database": "matchroom",
+  "tables": [
+    {
+      "schema": "public",
+      "name": "users",
+      "columns": [
+        {"name": "id", "type": "int64", "primaryKey": true},
+        {"name": "name", "type": "string"},
+        {"name": "pick", "type": "string"},
+        {"name": "stake", "type": "int64"}
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "games",
+      "columns": [
+        {"name": "id", "type": "int64", "primaryKey": true},
+        {"name": "home", "type": "string"},
+        {"name": "away", "type": "string"},
+        {"name": "minute", "type": "int64"},
+        {"name": "home_score", "type": "int64"},
+        {"name": "away_score", "type": "int64"},
+        {"name": "status", "type": "string"}
+      ]
+    },
+    {
+      "schema": "public",
+      "name": "leaderboard",
+      "columns": [
+        {"name": "id", "type": "int64", "primaryKey": true},
+        {"name": "user_id", "type": "int64"},
+        {"name": "name", "type": "string"},
+        {"name": "pick", "type": "string"},
+        {"name": "stake", "type": "int64"},
+        {"name": "profit", "type": "int64"},
+        {"name": "rank", "type": "int64"},
+        {"name": "locked", "type": "boolean"}
+      ]
+    }
+  ]
+}
